@@ -1,0 +1,29 @@
+/* .App {
+  font-family: sans-serif;
+  text-align: center;
+} */
+/* =====================================================================
+   [全域樣式重置] 消除瀏覽器預設白邊與外層滾輪
+   ===================================================================== */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  /* 強制隱藏最外層的滾動條，將滾動權力完全交給 App.tsx 內部的 Flexbox */
+  overflow: hidden;
+  /* 確保所有元素的寬高計算都包含 border 與 padding */
+  box-sizing: border-box;
+  /* 預設底色，避免在載入或深色模式切換時閃爍白光 */
+  background-color: #121212;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
